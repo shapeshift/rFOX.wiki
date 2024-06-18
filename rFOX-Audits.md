@@ -1,1 +1,1 @@
-- (Audits)[https://github.com/shapeshift/rFOX/tree/main/audits]
+- [Audits](https://github.com/shapeshift/rFOX/tree/main/audits)
