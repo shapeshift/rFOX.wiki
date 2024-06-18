@@ -34,7 +34,7 @@ Yes, the DAO intends to enable a snapshot strategy for the smart contract to ena
 
 ### Can mainnet FOX be staked?
 
-No, FOX needs to be bridged to Arbitrum prior to staking. This can be done in the Shapeshift UI. Please not that bridging FOX back to mainnet from Aribtrum takes 7 days. 
+No, FOX needs to be bridged to Arbitrum prior to staking. This can be done in the Shapeshift UI. Please note that bridging FOX back to mainnet from Aribtrum takes 7 days. 
 
 ### How will rewards and accounting be verified?
 
