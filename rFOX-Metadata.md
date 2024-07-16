@@ -1,3 +1,4 @@
 |Date|IPFS Hash|Reason|
 |----|---------|------|
-|7/1/2024|QmbBqNuQKe1FnHEHga7BnSWSSSR5qXTNHBfUe7yX2mD3FN|Epoch #0 Genesis|
+|06/17/2024|QmRfrDbddR7XKB8hDXb38ny7wH2aLZ9FP2zgghe79Ytse4|Epoch #-1 Seed Data|
+|07/01/2024|QmbBqNuQKe1FnHEHga7BnSWSSSR5qXTNHBfUe7yX2mD3FN|Epoch #0 Genesis|
