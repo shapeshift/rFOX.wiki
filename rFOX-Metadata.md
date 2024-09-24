@@ -5,4 +5,4 @@
 |08/01/2024|QmPY36xH6HnNTUEGwogsCJoxQLmDFKZZ662DYDEcqpJDSo|Epoch #1|Pending Rewards|
 |08/15/2024|QmTr3pFd14d5RaYao7LrtFkrR5ABoa4KCQqffx9G73SA1T|Epoch #1|rFOX reward distribution for Epoch #0 has been completed!|
 |09/01/2024|QmPYuHffJfCQuexWJYv4CpukhRAyw3YM8MJbCZ34ZGda3n|Epoch #2|Pending Rewards| 
-|09/13/2024| QmZH3B6d2BgpvnBk3rgQhFxz7w5eY9uc1uQVi16ESsSBj5 |Epoch #1| rFOX epoch #1 has been successfully distributed | 
+|09/13/2024| QmZH3B6d2BgpvnBk3rgQhFxz7w5eY9uc1uQVi16ESsSBj5 |Epoch #2| rFOX epoch #1 has been successfully distributed | 
