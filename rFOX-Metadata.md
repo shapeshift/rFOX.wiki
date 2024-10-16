@@ -7,3 +7,4 @@
 |09/01/2024|QmPYuHffJfCQuexWJYv4CpukhRAyw3YM8MJbCZ34ZGda3n|Epoch #2|Pending Rewards| 
 |09/13/2024| QmZH3B6d2BgpvnBk3rgQhFxz7w5eY9uc1uQVi16ESsSBj5 |Epoch #2| rFOX epoch #1 has been successfully distributed | 
 |10/01/2024|QmXKDmcV2WHhrNTKwE8RzwfA9Vy5KYSirMjVMpJAF9ogsL|Epoch #3|Pending Rewards| 
+|10/16/2024|Qme2oG8bvNoGE9NCYeUSJdPgaA6K9BvoJgEwGUWr9afVVT|Epoch #3|Update treasury address|
