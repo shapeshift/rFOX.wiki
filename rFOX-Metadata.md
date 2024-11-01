@@ -9,3 +9,4 @@
 |10/01/2024|QmXKDmcV2WHhrNTKwE8RzwfA9Vy5KYSirMjVMpJAF9ogsL|Epoch #3|Pending Rewards| 
 |10/16/2024|Qme2oG8bvNoGE9NCYeUSJdPgaA6K9BvoJgEwGUWr9afVVT|Epoch #3|Update Treasury Address|
 |10/16/2024|QmRKiwyENL6MUCPXm4MNRszQag863rFZQuFuD5YcxA8m3C|Epoch #3|rFOX Epoch #2 Reward Distribution|
+|11/01/2024|QmRJuUeRKQa3bASqEXuhbZ2yBeTK9KDzTPXVMocbg6UqJi|Epoch #4|Pending Rewards| 
