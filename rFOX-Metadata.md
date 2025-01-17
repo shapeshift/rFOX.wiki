@@ -14,3 +14,4 @@
 |12/04/2024|QmP3sZFYZzdUMyR7kQUdCm3vypMBGarFYkHG9CvPy1kVst|Epoch #5|Pending Rewards|
 |12/28/2024|QmU2ENzN6NjeY55EENtvnaTj79d3KFHdYNN9yeDq4MASsj|Epoch #5|rFOX Epoch #4 Reward Distribution|
 |01/02/2025|QmbNwYDp4whpeqWxr6qYmCv9dsyLPYpCrQ1eY6yRFKsUMK|Epoch #6|Pending Rewards|
+|01/17/2025|QmUR4e4FqCGqtGUVQX6PFsb9RtR5YpAJC5XQumKtJAUPkc|Epoch #6|rFOX Epoch #5 Reward Distribution|
