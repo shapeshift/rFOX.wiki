@@ -1,6 +1,6 @@
 # What is rFOX
 
-rFOX is a novel staking mechanism ratified by FOX token holders in [SCP-166](https://snapshot.org/#/shapeshiftdao.eth/proposal/0x0bb84bdf838fb90da922ce62293336bf7c0c67a9a1d6fe451ffaa29284722f9f). Currently, the proposal is limited to single sided FOX staking but community members are expected to propose additional approval for FOX<>ETH Liquidity Tokens as well. The contracts expect that any token will be fully ERC20 compliant and not a rebasing or fee on transfer type token. Stakers in contract lock their stakingToken and designate a Thorchain Rune address to associate with their staked balance. 
+rFOX is a novel staking mechanism ratified by FOX token holders in [SCP-166](https://snapshot.org/#/shapeshiftdao.eth/proposal/0x0bb84bdf838fb90da922ce62293336bf7c0c67a9a1d6fe451ffaa29284722f9f). [SCP-186](https://snapshot.box/#/s:shapeshiftdao.eth/proposal/0x689c1b2b4552ba1103b7d9040d5e3278f05354d5223543577775a178e5c260aa) expanded it's scope including WETH<>FOX LP tokens on Arbitrum. The contracts expect that any token will be fully ERC20 compliant and not a rebasing or fee on transfer type token, just single sided FOX staking and UNIv2 LP tokens are currently expected. Stakers in contract lock their stakingToken and designate a Thorchain Rune address to associate with their staked balance. 
 
 Stakers then receive a percentage of the Shapeshift DAO's total RUNE that is accumulated through affiliate fees during each epoch. The distribution of these rewards is handled off chain by the DAO multisig and is not part of the rFOX contract. The rFOX contract is responsible for tracking the staked balances and an arbitrary unit of rewards that are due to each staker. These reward units (similar to points) allow for an easy way to calculate each participants starting balance and ending balance for each epoch. The delta between these two values represents the accumulated rewards for a user in a given epoch, and a multiplier can be applied to then translate that into a RUNE amount for off chain distribution.
 
@@ -18,11 +18,11 @@ Epochs align with calendar months starting on July 1st 2024. Each epoch will las
 
 ### When are rewards distributed and how do I receive my RUNE rewards?
 
-Distributions of rewards will occur on the 15th of each month for the preceeding month. If the 15th falls on a weekend or holiday, the distribution will be completed the following business day. Users will not need to do anything to claim their rewards and then will be sent directly to the RUNE address designated by the user in the smart contract.
+Distributions of rewards will occur on the 15th of each month for the preceding month. If the 15th falls on a weekend or holiday, the distribution will be completed the following business day. Users will not need to do anything to claim their rewards and then will be sent directly to the RUNE address designated by the user in the smart contract.
 
 ### How do I change the RUNE address that I receive my rewards at? 
 
-You can set this in the Shapeshift UI or by interacting directly with the smart contract.  Please note that whatever RUNE address is associated with the staked FOX on the last block of the epoch will determine where rewards are sent for that epoch. Any updates to the RUNE adress will only apply for future epochs.
+You can set this in the Shapeshift UI or by interacting directly with the smart contract.  Please note that whatever RUNE address is associated with the staked FOX on the last block of the epoch will determine where rewards are sent for that epoch. Any updates to the RUNE address will only apply for future epochs.
 
 ### How do I get my FOX back? 
 
@@ -34,8 +34,8 @@ Yes, the DAO intends to enable a snapshot strategy for the smart contract to ena
 
 ### Can mainnet FOX be staked?
 
-No, FOX needs to be bridged to Arbitrum prior to staking. This can be done in the Shapeshift UI. Please note that bridging FOX back to mainnet from Aribtrum takes 7 days. 
+No, FOX needs to be bridged to Arbitrum prior to staking. This can be done in the Shapeshift UI. Please note that bridging FOX back to mainnet from Arbitrum through the native bridge takes 7 days.
 
 ### How will rewards and accounting be verified?
 
-At the end of each epoch, we will post a public record of the accounting to IPFS and link it on the forum for the community to validate before rewards are sent out.  Users can verify these amounts by running the open source CLI tool included in this repo.  Once the DAO distrbiutes the RUNE the transaction hashes for all of these distributions will be made public on IPFS as well.  Additionally, we will encode transaction metadata into the RUNE memo's to assist in auditability. 
+At the end of each epoch, we will post a public record of the accounting to IPFS and link it on the forum for the community to validate before rewards are sent out.  Users can verify these amounts by running the open source CLI tool included in this repo.  Once the DAO distributes the RUNE the transaction hashes for all of these distributions will be made public on IPFS as well.  Additionally, we will encode transaction metadata into the RUNE memo's to assist in auditability. 
