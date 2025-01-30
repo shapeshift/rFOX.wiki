@@ -4,4 +4,4 @@
 
 # LP tokens
 
-[Uni V2 WETH<>FOX pool tokens](https://arbiscan.io/address/0x83b51b7605d2e277e03a7d6451b1efc0e5253a2f)
+[Uni V2 WETH<>FOX LP - 0x83b51b7605d2e277e03a7d6451b1efc0e5253a2f](https://arbiscan.io/address/0x83b51b7605d2e277e03a7d6451b1efc0e5253a2f) 
