@@ -15,3 +15,6 @@
 |12/28/2024|QmU2ENzN6NjeY55EENtvnaTj79d3KFHdYNN9yeDq4MASsj|Epoch #5|rFOX Epoch #4 Reward Distribution|
 |01/02/2025|QmbNwYDp4whpeqWxr6qYmCv9dsyLPYpCrQ1eY6yRFKsUMK|Epoch #6|Pending Rewards|
 |01/17/2025|QmUR4e4FqCGqtGUVQX6PFsb9RtR5YpAJC5XQumKtJAUPkc|Epoch #6|rFOX Epoch #5 Reward Distribution|
+|02/03/2025|QmadHQccfPGsNMEiZX3QGsuDzdwXjXSs351Hp5h5hCREdo|Epoch #6|Migrate IPFS Data|
+|02/03/2025|QmaVJ67W3CAh4cx8rWHDvSwumfvDR58wXf9Lbh1R3w1B6k|Epoch #7|Pending Rewards|
+|02/03/2025|QmY2DcD1Do5z8ocBeW2oY8kK1sGd4h4mEHZUV5kzoDXkEi|Epoch #7|Update Burn and Distribution Rates|
