@@ -19,3 +19,4 @@
 |02/03/2025|QmaVJ67W3CAh4cx8rWHDvSwumfvDR58wXf9Lbh1R3w1B6k|Epoch #7|Pending Rewards|
 |02/03/2025|QmY2DcD1Do5z8ocBeW2oY8kK1sGd4h4mEHZUV5kzoDXkEi|Epoch #7|Update Burn and Distribution Rates|
 |02/19/2025|QmPvpBtGzaQwcmqA3LFk9eqNHmZFh4ENwWZxMQiioMsw2v|Epoch #7|rFOX Epoch #6 Reward Distribution|
+|03/01/2025|QmV5RtXo8kmTRKjToDynqw8UJpvhFM5STeCfWcTwe9fVC1|Epoch #8|Pending Rewards|
