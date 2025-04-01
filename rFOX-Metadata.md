@@ -21,4 +21,5 @@
 |02/19/2025|QmPvpBtGzaQwcmqA3LFk9eqNHmZFh4ENwWZxMQiioMsw2v|Epoch #7|rFOX Epoch #6 Reward Distribution|
 |03/01/2025|QmV5RtXo8kmTRKjToDynqw8UJpvhFM5STeCfWcTwe9fVC1|Epoch #8|rFOX Epoch #7 Pending Rewards|
 |03/14/2025|QmQtBA3gMQ6w4ax6oTPAFB9QunH2hp56TK4wHeaPYdEtDY|Epoch #8|rFOX Epoch #7 Reward Distribution|
-|04/01/2025|QmRD1MLaApvXShEh72f6un4CJuEndg2F68m99cktMNJ47L|Epoch #9|rFOX Epoch #8 Pending Rewards|
+|04/01/2025|Qmd7xUvCXDPmeAA2gVxGddxpSuHHQPFejc2gjuhfSHWB6V|Epoch #8|Update Treasury Address|
+|04/01/2025|Qmaq4mamfUxwVyzPRsGYdirYcqnfrFxfTkWTLdNofhs1eB|Epoch #9|rFOX Epoch #8 Pending Rewards|
