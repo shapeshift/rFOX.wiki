@@ -23,3 +23,4 @@
 |03/14/2025|QmQtBA3gMQ6w4ax6oTPAFB9QunH2hp56TK4wHeaPYdEtDY|Epoch #8|rFOX Epoch #7 Reward Distribution|
 |04/01/2025|Qmd7xUvCXDPmeAA2gVxGddxpSuHHQPFejc2gjuhfSHWB6V|Epoch #8|Update Treasury Address|
 |04/01/2025|Qmaq4mamfUxwVyzPRsGYdirYcqnfrFxfTkWTLdNofhs1eB|Epoch #9|rFOX Epoch #8 Pending Rewards|
+|04/16/2025|Qme7v3eRnxoq9aDLvmoEvJzY6aLifpRLNMZ87DnreanVKH|Epoch #9|rFOX Epoch #8 Reward Distribution|
