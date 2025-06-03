@@ -26,3 +26,4 @@
 |04/16/2025|Qme7v3eRnxoq9aDLvmoEvJzY6aLifpRLNMZ87DnreanVKH|Epoch #9|rFOX Epoch #8 Reward Distribution|
 |05/01/2025|QmSSgDoyc3RubRbwh4CUfvAyyJK8mHdiZHMKy6dGWePxep|Epoch #10|rFOX Epoch #9 Pending Rewards|
 |05/19/2025|bafkreidcymnjad6u2qvfmluzfg6siknccdzskwdnfb2fvqsxagk7vx53he|Epoch #10|rFOX Epoch #9 Reward Distribution|
+|06/03/2025|bafkreib2fkeawgeusi4yju4wykivzfuneikrzc4xgqi33equncyitdgj7y|Epoch #11|rFOX Epoch #10 Pending Rewards|
