@@ -35,3 +35,4 @@
 |09/05/2025|bafkreiaet72d7tolcobquwf3cdsvqgs5rxn4h7vxhprkdqfvyiyiim3k3q|Epoch #14|rFOX Epoch #13 Pending Rewards|
 |09/16/2025|bafkreigehwjmpbjslvxtbovqf2owee2ahis5gfces4h5diran742mxnfye|Epoch #14|rFOX Epoch #13 Reward Distribution|
 |10/02/2025|bafkreic5txrt6qngyqvmpglslaw6xlcec565xf3h3nmp7znuyfkfwo6d3e|Epoch #15|rFOX Epoch #14 Pending Rewards|
+|11/04/2025|bafkreie6miuubsjxoswohgvlhps3davppy2hlai5fxi2onwrhiddxnpxki|Epoch #15|rFOX Epoch #14 Reward Distribution|
