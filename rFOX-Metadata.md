@@ -45,4 +45,5 @@
 |01/21/2026|bafkreidwawtp6luapulgga67cicthy6saycxpzfeqomajxiosmlhkwgoyy|Epoch #18|Update Burn and Distribution Rates for v3|
 |02/05/2026|bafkreif5iysmns3muex2zyeym3c64m2vi25gdel4tpi642mha5onljxk5m|Epoch #19|rFOX Epoch #18 Pending Rewards|
 |02/11/2026|bafkreifsyavfxkj73pk5xy2gzqd4yh6njj2d6i6yfadv7xxd4xtqrmx32u|Epoch #19|rFOX Epoch #18 Reward Distribution|
-
+|03/02/2026|bafkreidktiaq5nm2jm4c4c7whjip7vbtdk6k2oxlwwc6ykxbzy643by324|Epoch #20|rFOX Epoch #19 Pending Rewards|
+|03/02/2026|bafkreibf7lcutzt65fxcgwtpsvey7pb4nv77btdctw6aukrhlqlp3gncc4|Epoch #20|rFOX Epoch #19 Reward Distribution|
