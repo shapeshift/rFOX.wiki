@@ -60,3 +60,5 @@
 |09/01/2026|bafkreibn7bx2d4ro46mxnhcs25a2drf3rp5d25gznwcxrjooxgnfzqvza4|Epoch #26|rFOX Epoch #25 Pending Rewards|
 |09/04/2026|bafkreib3ftdt4rhq4fapplsyesyzyorayvnc3a4csdmmbzbaim6tb3gndi|Epoch #26|rFOX Epoch #25 Reward Distribution|
 |10/01/2026|bafkreid4wvfkvnjmukiwiho7ume3qrbiht7mseyl6ablikhlwym4b3tmhi|Epoch #27|rFOX Epoch #26 Pending Rewards|
+|10/01/2026|bafkreif7prddyurip3v35kap3lejpn7treycxioqyzkvxxpc6tagn2zsry|Epoch #27|rFOX Epoch #26 Reward Distribution|
+|10/01/2026|bafkreifcvn6ofyeychliwcrtvdbmxix3wcp6fgzcute4c3zkr3eiqo7gqm|Epoch #27|Ethereum Migration|
