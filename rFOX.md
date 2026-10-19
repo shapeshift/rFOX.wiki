@@ -12,7 +12,7 @@ The owner of these contracts is the Shapeshift DAO multisig and the contracts ar
 
 ### When are rewards distributed and how do I receive my rewards?
 
-Rewards for each epoch are distributed at the beginning of the following month, once the accounting has been published. Users will not need to do anything to claim their rewards and they will be sent directly to the staking address designated by the user in the smart contract.
+Rewards for each epoch are distributed at the beginning of the following month. Users will not need to do anything to claim their rewards; they are sent directly to the address that staked.
 
 ### When does each epoch start and end?
 
@@ -36,8 +36,8 @@ The Arbitrum contracts stopped earning rewards on October 1st, 2026, and their u
 
 ### What share of revenue goes to stakers?
 
-Stakers receive 25% of DAO revenue in USDC. Separately, 5% of revenue is used to buy back FOX for the DAO treasury.
+Stakers receive 25% of DAO revenue in USDC. To encourage migration to mainnet, the October, November and December 2026 epochs were boosted to 50%. Separately, 5% of revenue is used to buy back FOX for the DAO treasury.
 
-### How will rewards and accounting be verified?
+### How are rewards calculated?
 
-At the end of each epoch, we will post a public record of the accounting to IPFS and link it on the forum for the community to validate before rewards are sent out.  Users can verify these amounts by running the open source CLI tool included in this repo. 
+At the end of each epoch, the DAO calculates each staker's rewards using the open source CLI tool included in this repo and then processes the distribution. 
