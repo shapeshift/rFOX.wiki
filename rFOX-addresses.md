@@ -4,7 +4,9 @@
 - [Proxy - 0x7AC9c77263473A9e1DC9621F97b886c1e90Ddd33](https://etherscan.io/address/0x7AC9c77263473A9e1DC9621F97b886c1e90Ddd33)
 - [Implementation - 0xC4414e8a478F65EFD013d69519119734E33eAc73](https://etherscan.io/address/0xC4414e8a478F65EFD013d69519119734E33eAc73)
 
-# Arbitrum
+# Arbitrum (deprecated)
+
+> rFOX moved to Ethereum mainnet on October 1st, 2026 ([SCP-219](https://snapshot.org/#/s:shapeshiftdao.eth/proposal/0xea83842972df870d6130cb97220d8c90f5a595577835e5f46a09ff7aa8e04d7d)). These contracts no longer earn rewards and are listed for unstaking and historical reference only.
 
 ### FOX Staking
 - [Proxy - 0xac2a4fd70bcd8bab0662960455c363735f0e2b56](https://arbiscan.io/address/0xac2a4fd70bcd8bab0662960455c363735f0e2b56)
