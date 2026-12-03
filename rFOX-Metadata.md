@@ -65,3 +65,4 @@
 |11/02/2026|bafkreihygglffnny2hwfwtr5xjqhdevra5o7sgadzug7jhspymjommmnai|Epoch #28|rFOX Epoch #27 Pending Rewards|
 |11/03/2026|bafkreihzpeocbhopnw6tnlytfnhnj33b4vp3gxy22imd2fpiyjtnmqq6eq|Epoch #28|rFOX Epoch #27 Reward Distribution|
 |12/02/2026|bafkreigft7qankrlveoarcnocxnp7tgughh2qtoyfkyb55mxynfp7lv75u|Epoch #29|rFOX Epoch #28 Pending Rewards|
+|12/03/2026|bafkreidl445xllr72ipdbouhdgxerur3bwayxzhtngclhunhn6valua7gy|Epoch #29|rFOX Epoch #28 Reward Distribution|
